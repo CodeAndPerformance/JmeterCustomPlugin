@@ -1,4 +1,4 @@
-package org.jmeter.jmeter.prometheus;
+package org.jmeter.prometheus;
 
 import org.apache.jmeter.config.Arguments;
 import org.apache.jmeter.samplers.SampleResult;

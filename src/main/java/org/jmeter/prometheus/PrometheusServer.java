@@ -1,4 +1,4 @@
-package org.jmeter.jmeter.prometheus;
+package org.jmeter.prometheus;
 
 import io.prometheus.client.exporter.HTTPServer;
 
